@@ -130177,3 +130177,7 @@ local-zone: "z9h9a5.com" always_refuse
 local-zone: "z9k5m2.com" always_refuse
 local-zone: "z9v2p9l8.com" always_refuse
 local-zone: "zjwc6.com" always_refuse
+
+# Oficio: Ofício nº 1130/2026/FIGF6/FIGF/SFI-ANATEL
+# Gerado em: 30/11/2026
+local-zone: "sguide.com" always_refuse
