@@ -134661,3 +134661,17 @@ local-zone: "za99a.com" always_refuse
 local-zone: "zero1biennial.org" always_refuse
 local-zone: "zoost1.com" always_refuse
 local-zone: "zzk24.app" always_refuse
+
+# Oficio: Ofício nº 292/2026-Del
+local-zone: "megafilmeshd.press" always_refuse
+# Oficio: Ofício nº 293/2026-Del
+local-zone: "123movie.group" always_refuse
+local-zone: "123movie4k.net" always_refuse
+local-zone: "123moviefreego.com" always_refuse
+local-zone: "123movies9.im" always_refuse
+local-zone: "123movies9.space" always_refuse
+local-zone: "cuevana08.com" always_refuse
+local-zone: "cuevana3-espanol.com" always_refuse
+local-zone: "cuevana3c.pro" always_refuse
+local-zone: "is123moviesto.com" always_refuse
+local-zone: "vizer.press" always_refuse
