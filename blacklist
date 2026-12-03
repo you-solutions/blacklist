@@ -141446,3 +141446,15 @@ local-zone: "cncbet.ws" always_refuse
 local-zone: "elitevip.bet" always_refuse
 local-zone: "jogo7.com" always_refuse
 local-zone: "tbwin.br.com" always_refuse
+
+# Oficio: Ofício nº 17260501 – CyberGaeco
+# Gerado em: 03/12/2026
+# Regras: 8
+local-zone: "canais-top.beer" always_refuse
+local-zone: "canaishd.top" always_refuse
+local-zone: "canaistop.asia" always_refuse
+local-zone: "canaistop.best" always_refuse
+local-zone: "netcine.wiki" always_refuse
+local-zone: "netcinesh.lat" always_refuse
+local-zone: "netcinety.lat" always_refuse
+local-zone: "xilften.best" always_refuse
