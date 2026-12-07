@@ -143928,3 +143928,41 @@ local-zone: "xparibet.io" always_refuse
 local-zone: "xparibet.org" always_refuse
 local-zone: "xparibetbangla.com" always_refuse
 local-zone: "xparibettz.com" always_refuse
+
+# Oficio: OFÍCIO Nº 4600/2026/CIBERLAB-DIOPI/DIOPI/SENASP/MJ
+# Gerado em: 07/12/2026
+local-zone: "appsgood.fun" always_refuse
+local-zone: "ativadormax.com" always_refuse
+local-zone: "ativegood.com.br" always_refuse
+local-zone: "blza.fun" always_refuse
+local-zone: "boxtv.fun" always_refuse
+local-zone: "dnsbox.fun" always_refuse
+local-zone: "dnsgood.fun" always_refuse
+local-zone: "doflix.net" always_refuse
+local-zone: "doramasonline.net" always_refuse
+local-zone: "doramasonline.org" always_refuse
+local-zone: "doramasonline.top" always_refuse
+local-zone: "friggagames.com" always_refuse
+local-zone: "infinitotv.com.br" always_refuse
+local-zone: "iptvbarato.com" always_refuse
+local-zone: "jmsconnectrural.com.br" always_refuse
+local-zone: "marracloud.com" always_refuse
+local-zone: "maxbox.fun" always_refuse
+local-zone: "nordikgames.com.br" always_refuse
+local-zone: "painelgood.com" always_refuse
+local-zone: "playsimbox.fun" always_refuse
+local-zone: "starckfilmes.com" always_refuse
+local-zone: "starckfilmes.com.br" always_refuse
+local-zone: "starckfilmes.online" always_refuse
+local-zone: "tcomp.net" always_refuse
+local-zone: "topanimes.net" always_refuse
+local-zone: "vizzionbox.fun" always_refuse
+local-zone: "xuione.cloud" always_refuse
+# Oficio: OFÍCIO Nº 4610/2026/CIBERLAB-DIOPI/DIOPI/SENASP/MJ
+# Gerado em: 07/12/2026
+local-zone: "rstvprimehd.com" always_refuse
+local-zone: "sirtvprime.com.br" always_refuse
+local-zone: "sirtvtesteiptv.com" always_refuse
+local-zone: "sktprimer.com.br" always_refuse
+local-zone: "sktrevolutiontv.co" always_refuse
+local-zone: "webnode.pa" always_refuse
