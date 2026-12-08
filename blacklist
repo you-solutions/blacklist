@@ -144257,3 +144257,6 @@ local-zone: "yvesbox.xyz" always_refuse
 # Oficio: Ofício nº 206-E/2026-ANCINE/SRG. Bloqueio de domínios (sítios eletrônicos).
 # Gerado em: 08/12/2026
 local-zone: "ww.gov" always_refuse
+
+# Oficio: OFÍCIO Nº 4617/2026/CIBERLAB-DIOPI/DIOPI/SENASP/MJ
+local-zone: "animeplayer.com.br" always_refuse
