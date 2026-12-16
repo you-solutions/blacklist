@@ -155245,3 +155245,10 @@ local-zone: "1win.expert" always_refuse
 local-zone: "1win.support" always_refuse
 local-zone: "1winconcierge.com" always_refuse
 local-zone: "vipconcierge.top" always_refuse
+
+# Oficio: Ofício nº 17298476 – CyberGaeco
+local-zone: "netcine.garden" always_refuse
+local-zone: "netcine.homes" always_refuse
+local-zone: "netcinexx.lat" always_refuse
+local-zone: "xilften.sx" always_refuse
+local-zone: "xilftentv.top" always_refuse
